@@ -3,6 +3,9 @@
 [![Revit 2024+](https://img.shields.io/badge/Revit-2024%2B-0696D7)](#requirements)
 [![pyRevit extension](https://img.shields.io/badge/pyRevit-extension-E05A2B)](https://github.com/pyrevitlabs/pyRevit)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Status: archived](https://img.shields.io/badge/status-archived-lightgrey)](#)
+
+> **This repository is archived and no longer maintained.** Version 1.1.0 is the final release. I now build my Revit tools as C# add-ins in [jfs-revit-plugin](https://github.com/javi-arch/jfs-revit-plugin).
 
 A [pyRevit](https://github.com/pyrevitlabs/pyRevit) extension that adds a **JFS** tab to the Revit ribbon. Its buttons export and import type parameter text with Excel, keep legend annotations in sync with the model, and size evacuation doors and stairs under the Spanish building code (CTE DB-SI).
 
